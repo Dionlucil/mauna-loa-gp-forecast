@@ -1,0 +1,4 @@
+model,months 1-12,months 13-24,months 25-36
+harmonic regression,0.871,0.75,0.591
+"GP, raw series",0.917,0.947,0.924
+GP on quadratic residuals,0.917,0.902,0.803

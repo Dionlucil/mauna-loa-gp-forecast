@@ -1,0 +1,5 @@
+model,months 1-12,months 13-24,months 25-36,all 36 months
+seasonal naive + drift,0.676,0.958,1.102,0.929
+harmonic regression,1.03,1.228,1.438,1.243
+"GP, raw series",0.472,0.808,1.049,0.812
+GP on quadratic residuals,0.479,0.809,1.062,0.819
